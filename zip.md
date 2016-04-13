@@ -3,7 +3,7 @@ Based on the contents of the ZIP file it will determine a more exact file type. 
 
 It can identify the following file types:
 
-## Generic Zip Files
+### Generic Zip Files
 * jar - Java Archive
 * war - Web Application Java Archive
 * ear - Enterprise Java Archive
@@ -13,7 +13,8 @@ It can identify the following file types:
 * ipa - iOS Application Archive
 * scrom_pif - Shareable Content Object Reference Model Content Package
 
-## Content XML Based File(has a file named "[Content_Types].xml", i.e. OOXML Documents)
+### Content XML Based File
+__(has a file named "[Content_Types].xml", i.e. OOXML Documents)__
 * docm - Microsoft Office Open XML Macro-Enabled Document
 * dotm - Microsoft Office Open XML Macro-Enabled Document Template
 * docx - Microsoft Office Open XML Document
@@ -34,7 +35,8 @@ It can identify the following file types:
 * xps - Microsoft XML Paper Specfication
 
 
-## MimeType Based Files (has a file named "mimetype", i.e. Open Document)
+### MimeType Based Files 
+__(has a file named "mimetype", i.e. Open Document)__
 * odt - Open Document Text
 * ods - Open Document Spreadsheet
 * odp - Open Document Presentation
