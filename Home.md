@@ -2,8 +2,8 @@
 FileId can identify the following formats:
 
 ## Detailed Secondary Inspection
-* oless - OLE Structured Storage [0xD0,0xCF,0x11,0xE0] [oless|further details are available]
-* zip - Zip Archive [0x50,0x4B] - [zip|further details are available]
+* oless - OLE Structured Storage [0xD0,0xCF,0x11,0xE0] [[further details are available|oless]]
+* zip - Zip Archive [0x50,0x4B] - [[futher details are available|zip]]
 
 ## Detailed Information
 * exe - DOS Executable [0x4D,0x5A]
