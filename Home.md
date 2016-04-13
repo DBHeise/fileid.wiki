@@ -2,7 +2,7 @@
 FileId can identify the following formats:
 
 ## Detailed Secondary Inspection
-* [[oless]] - OLE Structured Storage [0xD0,0xCF,0x11,0xE0] [[further details are available|oless]]
+* [[oless]] - OLE Structured Storage [0xD0,0xCF,0x11,0xE0] - [[further details are available|oless]]
 * [[zip]] - Zip Archive [0x50,0x4B] - [[futher details are available|zip]]
 
 ## Detailed Information
