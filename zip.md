@@ -14,7 +14,7 @@ It can identify the following file types:
 * scrom_pif - Shareable Content Object Reference Model Content Package
 
 ### Content XML Based File
-__(has a file named "[Content_Types].xml", i.e. OOXML Documents)__
+_(has a file named "[Content_Types].xml", i.e. OOXML Documents)_
 * docm - Microsoft Office Open XML Macro-Enabled Document
 * dotm - Microsoft Office Open XML Macro-Enabled Document Template
 * docx - Microsoft Office Open XML Document
@@ -36,7 +36,7 @@ __(has a file named "[Content_Types].xml", i.e. OOXML Documents)__
 
 
 ### MimeType Based Files 
-__(has a file named "mimetype", i.e. Open Document)__
+_(has a file named "mimetype", i.e. Open Document)_
 * odt - Open Document Text
 * ods - Open Document Spreadsheet
 * odp - Open Document Presentation
