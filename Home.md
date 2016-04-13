@@ -2,11 +2,11 @@
 FileId can identify the following formats:
 
 ## Detailed Secondary Inspection
-* oless - OLE Structured Storage [0xD0,0xCF,0x11,0xE0] [[further details are available|oless]]
-* zip - Zip Archive [0x50,0x4B] - [[futher details are available|zip]]
+* [[oless]] - OLE Structured Storage [0xD0,0xCF,0x11,0xE0] [[further details are available|oless]]
+* [[zip]] - Zip Archive [0x50,0x4B] - [[futher details are available|zip]]
 
 ## Detailed Information
-* exe - DOS Executable [0x4D,0x5A]
+* [[exe]] - DOS Executable [0x4D,0x5A]
 * elf - ELF Executable [0x7F,0x45,0x4C,0x46]
 * dex - Dalvik Executable [0x64,0x65,0x78,0x0A,0x30,0x33,0x35,0x00]
 * dwg - Autocad Drawing [0x41,0x43,0x31,0x30]
